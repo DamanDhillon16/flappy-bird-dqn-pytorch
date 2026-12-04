@@ -125,4 +125,5 @@ Press **SPACE** to flap.
 Python · PyTorch · Gymnasium · Pygame · PyYAML
 
 ## Author 
-Daman Dhillon 
+Daman Dhillon  |
+[LinkedIn](https://https://www.linkedin.com/in/daman-jeet-kaur-dhillon-324191312/) | [GitHub](https://github.com/DamanDhillon16)
