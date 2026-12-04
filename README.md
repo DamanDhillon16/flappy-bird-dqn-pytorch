@@ -2,8 +2,10 @@
 
 A Deep Q-Network (DQN) agent, built from scratch in **PyTorch**, that learns to play Flappy Bird using the [`flappy-bird-gymnasium`](https://github.com/markub3327/flappy-bird-gymnasium) environment.
 
+## Demo
 <p align="center">
-  <img src="assets/demo.gif" alt="Trained agent playing Flappy Bird" width="300"/>
+<img width="350" height="624" alt="FlappybirdGIF-ezgif com-resize" src="https://github.com/user-attachments/assets/75e712af-1b21-487d-a38e-60fc107d93f8" />
+
 </p>
 
 ## Features
@@ -112,6 +114,13 @@ Press **SPACE** to flap.
 |---|---|
 | Best episode reward | ~14.0 |
 | Episode where best was reached | 36,518 |
+
+Training log showing the best reward improving over time:
+
+<img width="578" height="455" alt="image" src="https://github.com/user-attachments/assets/4d175ae4-c0a8-46a8-a936-cd2328ae6e24" />
+
+
+*The log contains multiple training runs appended one after another. The best result, ~14.0, was reached at episode 36,518.*
 
 ## Possible Improvements
 
